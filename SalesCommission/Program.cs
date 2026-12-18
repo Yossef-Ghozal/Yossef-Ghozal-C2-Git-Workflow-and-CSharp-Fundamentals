@@ -31,6 +31,11 @@ else if (returnedProducts > grossSales)
     isValid = false;
     errorMessage = "Error: Returned products value cannot exceed gross sales.";
 }
+else if (monthlyTarget <= 0)
+{
+    isValid = false;
+    errorMessage = "Error: Monthly target must be greater than zero.";
+}
 
 if (isValid)
 {
