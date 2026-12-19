@@ -111,6 +111,27 @@ if (isValid)
     Console.WriteLine("--------------------------------------------------");
 
     Console.WriteLine($"{"Final Compensation",-30}: {finalCompensation:N2} EGP");
+    
+    string performanceStatus;
+
+    if (achievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (achievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (achievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
+
+    Console.WriteLine($"{"Performance Status",-30}: {performanceStatus}");
 
     Console.WriteLine("==================================================");
     
