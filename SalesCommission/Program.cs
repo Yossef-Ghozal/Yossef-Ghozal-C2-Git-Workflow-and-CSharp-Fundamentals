@@ -16,6 +16,7 @@ if (isValid)
     // ========== CALCULATIONS ==========
 
     decimal netSales = grossSales - returnedProducts;
+    decimal achievement = netSales / monthlyTarget * 100m;
 
     // ========== REPORT ==========
 
