@@ -85,7 +85,7 @@ if (isValid)
     // ========== REPORT ==========
 
     Console.WriteLine("==================================================");
-    Console.WriteLine("                  SALES REPORT                    ");
+    Console.WriteLine("              SALES COMMISSION REPORT             ");
     Console.WriteLine("==================================================");
 
     Console.WriteLine($"{"Employee Name",-30}: {employeeName}");
